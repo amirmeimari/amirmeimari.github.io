@@ -10,14 +10,14 @@ Visit http://127.0.0.1:8086/styleshift/. No install or build is required. All we
 
 ## Product and release sources
 
-The website presents published version 2.0.0. The live Chrome Web Store listing was verified on 2026-11-06: version 2.0.0, updated November 6, 2026. The hero status, install notes, structured data, and changelog are updated together. The interface images remain development captures, as their caption states. For future releases, verify the live listing before updating all release labels together.
+The website presents published version 2.0.3. The hero, install notes, structured data, and changelog reflect the current release. The changelog also records the 2.0.2 local build and the published 2.0 launch. The interface images are 2.0 development captures, as their caption states.
 
 Reference checkout: the public [StyleShift repository](https://github.com/amirmeimari/styleshift).
 
 - Design: `src/index.css`, `tailwind.config.ts`, `src/components/brand-icon.tsx`, popup/options components.
 - Features: ordered stack, font catalog, CSS editor, storage and i18n implementation.
 - Release history: `CHANGELOG.md`; 2.0 changes: completed tickets under `docs/redesign/tickets/`.
-- Release status: `docs/store/v2.0.0/STATUS.md`.
+- Release status: `CHROMEWEBSTORE.md` and `docs/store/v2.0.0/STATUS.md`.
 - Canonical store ID: `mcaoegkknaepofhmlljnemngbkemmkea`.
 
 ## Assets
