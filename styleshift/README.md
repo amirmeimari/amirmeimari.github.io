@@ -10,7 +10,7 @@ Visit http://127.0.0.1:8086/styleshift/. No install or build is required. All we
 
 ## Product and release sources
 
-The website presents published version 2.0.3. The hero, install notes, structured data, and changelog reflect the current release. The changelog also records the 2.0.2 local build and the published 2.0 launch. The interface images are 2.0 development captures, as their caption states.
+The website presents published version 2.0.3. The hero, install notes, structured data, and changelog reflect the current release.
 
 Reference checkout: the public [StyleShift repository](https://github.com/amirmeimari/styleshift).
 
@@ -23,7 +23,7 @@ Reference checkout: the public [StyleShift repository](https://github.com/amirme
 ## Assets
 
 - `assets/brand-dark.png` / `brand-light.png`: approved extension artwork copied unchanged from `public/icons/dark/icon128.png` / `light/icon128.png`. Dark artwork is used on light backgrounds, light artwork on dark backgrounds. The dark artwork is the refreshed charcoal tile with a white S and orange accent, replacing the original orange S.
-- `assets/ui/fonts-light.png` / `fonts-dark.png`: unchanged 420×600 captures from `docs/store/v2.0.0/captures/fonts-light.png` / `docs/redesign/evidence/preview-rtl/after-en-dark.png`. The light capture includes the refreshed dark artwork. These are actual implemented UI shown with development Chrome API mocks, not installed-extension QA. The visible caption identifies the development preview.
+- `assets/ui/fonts-light.png` / `fonts-dark.png`: 840×1200 captures of the Fonts tab from `release/styleshift-v2.0.3.zip`, loaded in Chrome with sample settings at a 420×600 viewport. Both show the editable English and Persian preview.
 - The language specimen and CSS/typography examples are website illustrations, not extension screenshots. The specimen follows one Inter → Vazirmatn → system fallback stack for every language.
 - Fonts copied unchanged from the extension: Inter 400/700, Vazirmatn 400, JetBrains Mono 400. License files sit alongside them. Official Inter and Vazirmatn license texts were retrieved from their upstream repositories; JetBrains Mono's license was bundled with the extension.
 - The prior `assets/hero.jpg`, `icon.png` and `logo.png` are retained to preserve existing assets and inbound references. The redesigned page does not use them.
